@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DevCore Virtual — Software a medida para pequeños negocios colombianos. Panaderías, ferreterías, tiendas y más." />
+  <title>DevCore Virtual — Software a medida</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       HEADER
+  ═══════════════════════════════════════════════ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="header__logo" aria-label="DevCore Virtual — Inicio">
+        <img src="assets/img/logo.jfif" alt="DevCore Virtual" class="header__logo-img" />
+        <span class="header__logo-text">DevCore <span class="accent">Virtual</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <ul class="nav__list" id="navList">
+          <li><a href="#servicios" class="nav__link">Servicios</a></li>
+          <li><a href="#productos" class="nav__link">Productos</a></li>
+          <li><a href="#nosotros" class="nav__link">¿Por qué nosotros?</a></li>
+          <li><a href="#contacto" class="nav__link nav__link--cta">Contáctanos</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navList">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════════ -->
+  <section class="hero" id="inicio">
+    <div class="hero__glow hero__glow--1" aria-hidden="true"></div>
+    <div class="hero__glow hero__glow--2" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="hero__tag" id="heroTag"></p>
+        <h1 class="hero__title" id="heroTitle"></h1>
+        <p class="hero__subtitle" id="heroSubtitle"></p>
+        <div class="hero__actions">
+          <a href="#contacto" class="btn btn--primary" id="heroCta"></a>
+          <a href="#servicios" class="btn btn--ghost" id="heroSecondary"></a>
+        </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="code-window">
+          <div class="code-window__bar">
+            <span class="dot dot--red"></span>
+            <span class="dot dot--yellow"></span>
+            <span class="dot dot--green"></span>
+          </div>
+          <pre class="code-window__body"><code id="heroCode"></code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       SERVICIOS
+  ═══════════════════════════════════════════════ -->
+  <section class="section services" id="servicios">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag" id="servicesSectionTag"></span>
+        <h2 class="section__title" id="servicesSectionTitle"></h2>
+        <p class="section__subtitle" id="servicesSectionSubtitle"></p>
+      </div>
+      <div class="cards-grid" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       PRODUCTOS
+  ═══════════════════════════════════════════════ -->
+  <section class="section products" id="productos">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag" id="productsSectionTag"></span>
+        <h2 class="section__title" id="productsSectionTitle"></h2>
+        <p class="section__subtitle" id="productsSectionSubtitle"></p>
+      </div>
+      <div class="products__placeholder" id="productsPlaceholder">
+        <div class="coming-soon">
+          <div class="coming-soon__icon" aria-hidden="true">🚀</div>
+          <p class="coming-soon__text" id="productsComingSoon"></p>
+        </div>
+      </div>
+      <!-- Los cards de productos se inyectarán desde CONFIG cuando estén listos -->
+      <div class="cards-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       ¿POR QUÉ NOSOTROS?
+  ═══════════════════════════════════════════════ -->
+  <section class="section why" id="nosotros">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag" id="whySectionTag"></span>
+        <h2 class="section__title" id="whySectionTitle"></h2>
+        <p class="section__subtitle" id="whySectionSubtitle"></p>
+      </div>
+      <div class="why__grid" id="whyGrid"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       CONTACTO
+  ═══════════════════════════════════════════════ -->
+  <section class="section contact" id="contacto">
+    <div class="container contact__inner">
+      <div class="contact__info">
+        <span class="section__tag" id="contactSectionTag"></span>
+        <h2 class="section__title" id="contactSectionTitle"></h2>
+        <p class="contact__text" id="contactText"></p>
+        <div class="contact__quick" id="contactQuick"></div>
+      </div>
+
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required autocomplete="name" />
+        </div>
+        <div class="form-group">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="tu@correo.com" required autocomplete="email" />
+        </div>
+        <div class="form-group">
+          <label for="negocio">Tipo de negocio</label>
+          <input type="text" id="negocio" name="negocio" placeholder="Panadería, ferretería, tienda…" />
+        </div>
+        <div class="form-group">
+          <label for="mensaje">¿En qué te podemos ayudar?</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tu proyecto…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full" id="contactSubmit"></button>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy" id="footerCopy"></p>
+      <nav aria-label="Redes sociales" class="footer__socials" id="footerSocials"></nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
