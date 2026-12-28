@@ -135,7 +135,7 @@ const CONFIG = {
     text:       "Cuéntanos qué tipo de negocio tienes y qué problema quieres resolver. Te respondemos en menos de 24 horas.",
     whatsapp:   "https://wa.me/573054426369?text=Hola%20DevCore%20Virtual%2C%20quiero%20información",
     email:      "mailto:devcorevirtual@gmail.com",
-    formspree:  "https://formspree.io/f/YOUR_FORM_ID", // ← Reemplaza con tu ID de Formspree
+    formspree:  "https://formspree.io/f/moewrapq",
     submitText: "Enviar mensaje",
   },
 
