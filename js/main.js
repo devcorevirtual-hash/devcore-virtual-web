@@ -103,7 +103,7 @@ const CONFIG = {
       {
         icon:  "💰",
         title: "Precios para pequeños negocios",
-        desc:  "Sin costos ocultos ni contratos largos. Pagás lo que usás.",
+        desc:  "Sin costos ocultos ni contratos largos. Pagas lo que usas.",
       },
       {
         icon:  "⚡",
@@ -141,11 +141,10 @@ const CONFIG = {
 
   /* ── FOOTER ───────────────────────────────────── */
   footer: {
-    copy: "© 2025 DevCore Virtual. Todos los derechos reservados.",
+    copy: "© 2026 DevCore Virtual. Todos los derechos reservados.",
     socials: [
-      { icon: "📘", label: "Facebook",  href: "#" },
-      { icon: "📸", label: "Instagram", href: "#" },
-      { icon: "💼", label: "LinkedIn",  href: "#" },
+      // Agrega aquí las redes cuando existan, con su enlace real:
+      // { icon: "📸", label: "Instagram", href: "https://..." },
     ],
   },
 };
