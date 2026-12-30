@@ -101,8 +101,15 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 .header.scrolled {
   background: rgba(10, 22, 40, 0.92);
-  backdrop-filter: blur(14px);
   box-shadow: 0 1px 0 var(--border);
+}
+/* El desenfoque va en un pseudo-elemento: puesto en .header encierra el menú móvil (position: fixed) */
+.header.scrolled::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  backdrop-filter: blur(14px);
 }
 .header__inner {
   display: flex;
